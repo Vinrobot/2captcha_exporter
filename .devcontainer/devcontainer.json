@@ -1,0 +1,26 @@
+{
+	"name": "Workspace",
+	"image": "mcr.microsoft.com/devcontainers/base:trixie",
+	"features": {
+		"ghcr.io/devcontainers/features/go:1": {
+			"installGoTools": true,
+			"version": "1.27"
+		}
+	},
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"golang.go",
+				"redhat.vscode-yaml",
+				"editorconfig.editorconfig"
+			],
+			"settings": {
+				"go.lintTool": "golangci-lint",
+				"editor.formatOnSave": true,
+				"[go]": {
+					"editor.defaultFormatter": "golang.go"
+				}
+			}
+		}
+	}
+}
