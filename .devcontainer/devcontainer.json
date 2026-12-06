@@ -5,6 +5,15 @@
 		"ghcr.io/devcontainers/features/go:1": {
 			"installGoTools": true,
 			"version": "1.27"
+		},
+		"ghcr.io/devcontainers/features/docker-outside-of-docker:1": {
+			"moby": false,
+			"installDockerBuildx": true,
+			"version": "latest",
+			"dockerDashComposeVersion": "v2"
+		},
+		"ghcr.io/devcontainers-extra/features/act-asdf:2": {
+			"version": "latest"
 		}
 	},
 	"customizations": {

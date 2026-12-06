@@ -1,0 +1,3 @@
+--strict
+--rm
+--platform=ubuntu-26.04=catthehacker/ubuntu:full-26.04
